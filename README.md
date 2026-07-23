@@ -1,5 +1,29 @@
 # pinecone
 
+1.1  
+<img width="1457" height="770" alt="1_1n" src="https://github.com/user-attachments/assets/8fc9b877-55df-4ccd-b6f4-a96479db7ac1" />  
+
+1.2  
+<img width="1451" height="401" alt="1_2n" src="https://github.com/user-attachments/assets/bec8faa0-5797-40b5-807b-d4ff85943be0" />  
+
+1.3  
+<img width="1457" height="302" alt="1_3n" src="https://github.com/user-attachments/assets/6f434fa4-e40e-4de8-9cdc-45d8bfccc252" />  
+
+1.4  
+<img width="1487" height="872" alt="1_4_1" src="https://github.com/user-attachments/assets/dd0eab40-d01a-4a60-ae79-2d756fb1f029" />  
+<img width="1447" height="932" alt="1_4_2" src="https://github.com/user-attachments/assets/284764ba-2271-4959-8893-ea4c207b36b3" />  
+<img width="1462" height="937" alt="1_4_3" src="https://github.com/user-attachments/assets/1d869883-ac33-4d64-a757-68e7d554b44b" />  
+<img width="1450" height="963" alt="1_4_4" src="https://github.com/user-attachments/assets/573b55f1-5f39-4b98-9b27-5be46a8fa470" />  
+
+1.5  
+<img width="1461" height="820" alt="1_5_1" src="https://github.com/user-attachments/assets/227f80d6-85ff-4c44-8fcb-1d0b8ee8460a" />  
+<img width="1443" height="845" alt="1_5_2" src="https://github.com/user-attachments/assets/058d0d1c-d7fb-4bce-882e-8266117da2e7" />  
+<img width="1472" height="607" alt="1_5_3" src="https://github.com/user-attachments/assets/dc9791b9-6c60-459a-b3ed-fc1b97a1e777" />  
+
+1.6  
+<img width="2143" height="1201" alt="1_6_1" src="https://github.com/user-attachments/assets/e94d288d-5b62-4535-adcf-442cbcaf0817" />  
+<img width="1266" height="1135" alt="1_6_2" src="https://github.com/user-attachments/assets/6ac756e9-ac62-4858-bbd0-f0c689b41d6c" />  
+<img width="802" height="832" alt="1_6_3" src="https://github.com/user-attachments/assets/6bd971f6-49dd-40e4-9763-517a04c760d3" />  
 
 
 Частина 1.2  
