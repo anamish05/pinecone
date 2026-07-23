@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.env
+embeddings/
+data/*.parquet
+data/*.json

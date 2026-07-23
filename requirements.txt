@@ -1,0 +1,9 @@
+pinecone
+sentence-transformers
+rank-bm25
+kaggle
+pandas
+numpy
+tqdm
+pyarrow
+python-dotenv
